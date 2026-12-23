@@ -1,0 +1,6 @@
+{
+  "name": "Agentic Document Intelligence System",
+  "description": "Enterprise multi-agent AI platform for document processing, classification, extraction, analysis, semantic RAG search, comparison, and report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
